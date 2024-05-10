@@ -3,7 +3,7 @@ import { winstonLogger } from '@yuangao0317/ms-rrts-at-shared-common';
 import client, { Channel, Connection } from 'amqplib';
 import { Logger } from 'winston';
 
-const log: Logger = winstonLogger(`${config.ELASTIC_SEARCH_URL}`, 'authServiceMessageBrokerQueue', 'debug');
+const log: Logger = winstonLogger(`${config.ELASTIC_SEARCH_URL}`, 'authServiceMessageBrokerQueueConnection', 'debug');
 
 async function createConnection(): Promise<Channel | undefined> {
   try {
