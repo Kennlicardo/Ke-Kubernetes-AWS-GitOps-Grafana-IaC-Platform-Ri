@@ -1,6 +1,11 @@
 # Created by https://www.toptal.com/developers/gitignore/api/node,react
 # Edit at https://www.toptal.com/developers/gitignore?templates=node,react
 
+
+**/.npmrc
+**/.env
+**/.env.dev
+
 ### Node ###
 # Logs
 logs
@@ -46,6 +51,7 @@ build/Release
 node_modules/
 jspm_packages/
 
+**/node_modules/
 docker-volumes/
 
 # Snowpack dependency directory (https://snowpack.dev/)
@@ -85,8 +91,8 @@ web_modules/
 .env.production.local
 .env.local
 .env.dev
-
-.npmrc
+.env.development
+.env.*
 
 # parcel-bundler cache (https://parceljs.org/)
 .cache
